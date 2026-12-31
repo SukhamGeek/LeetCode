@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/SukhamGeek/LeetCode/tree/master/0204-count-primes) |
 | [0264-ugly-number-ii](https://github.com/SukhamGeek/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0319-bulb-switcher](https://github.com/SukhamGeek/LeetCode/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/SukhamGeek/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0939-minimum-area-rectangle](https://github.com/SukhamGeek/LeetCode/tree/master/0939-minimum-area-rectangle) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SukhamGeek/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1362-closest-divisors](https://github.com/SukhamGeek/LeetCode/tree/master/1362-closest-divisors) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/SukhamGeek/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/SukhamGeek/LeetCode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/SukhamGeek/LeetCode/tree/master/0260-single-number-iii) |
+| [0672-bulb-switcher-ii](https://github.com/SukhamGeek/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/SukhamGeek/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/SukhamGeek/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/SukhamGeek/LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/SukhamGeek/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/SukhamGeek/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0542-01-matrix](https://github.com/SukhamGeek/LeetCode/tree/master/0542-01-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/SukhamGeek/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/SukhamGeek/LeetCode/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/SukhamGeek/LeetCode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/SukhamGeek/LeetCode/tree/master/0743-network-delay-time) |
@@ -325,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/SukhamGeek/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/SukhamGeek/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0669-trim-a-binary-search-tree](https://github.com/SukhamGeek/LeetCode/tree/master/0669-trim-a-binary-search-tree) |
+| [0672-bulb-switcher-ii](https://github.com/SukhamGeek/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/SukhamGeek/LeetCode/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/SukhamGeek/LeetCode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/SukhamGeek/LeetCode/tree/master/0743-network-delay-time) |
